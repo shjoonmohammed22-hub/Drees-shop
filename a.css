@@ -1,0 +1,188 @@
+body {
+    background: linear-gradient(to right, #ffe4ec, #f8f8f8);
+    font-family: Arial;
+    margin: 0;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0%;
+    padding: 0%;
+}
+nav a{
+    color: aliceblue;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: inline-block;
+}
+nav a:hover{
+    background-color: rgb(136, 193, 214);
+}
+nav li {
+ display: inline;
+}
+/* الهيدر */
+header {
+    background-color: #ff6f91;
+    color: white;
+    padding: 25px;
+    font-size: 20px;
+}
+
+/* الكروت */
+.card {
+    display: inline-block;
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+/* حركة عند المرور */
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* الصور */
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* الأزرار */
+.btn,
+button {
+    display: inline-block;
+    background-color: #ff6f91;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-top: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+/* تأثير الزر */
+.btn:hover,
+button:hover {
+    background-color: #ff3e6c;
+}
+
+/* إخفاء checkbox */
+input[type="checkbox"] {
+    display: none;
+}
+
+/* عند اختيار المنتج */
+input:checked+.card {
+    border: 3px solid #ff6f91;
+    transform: scale(1.05);
+}
+
+/* تسجيل الدخول */
+.login-box {
+    width: 250px;
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* مربعات الإدخال */
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    display: block;
+}
+
+/* الفوتر */
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    color: #444;
+    font-size: 18px;
+}/* السلة */
+.cart-box {
+    background: white;
+    width: 250px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* نخفي المنتجات بالبداية */
+.item1,
+.item2,
+.item3 {
+    display: none;
+}
+
+/* نظهر المنتج عند الطلب */
+#dress1:checked~.cart-box .item1 {
+    display: block;
+}
+
+#dress2:checked~.cart-box .item2 {
+    display: block;
+}
+
+#dress3:checked~.cart-box .item3 {
+    display: block;
+}
+#dress1:checked~.cart-box .item1 {
+    display: block;
+}
+
+#dress2:checked~.cart-box .item2 {
+    display: block;
+}
+
+#dress3:checked~.cart-box .item3 {
+    display: block;
+}
+.welcome {
+    color: #FFBECE;
+    margin-top: 20px;
+    font-size: 30px;
+}
+nav {
+    margin-top: 20px;
+}
+
+.menu-btn {
+    background: #ff6f91;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+}
+.review-box {
+    background: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.review-box h3 {
+    color: #ff3e6c;
+}
+.logo {
+    width: 150px;
+    margin-top: 10px;
+}
